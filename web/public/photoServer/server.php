@@ -647,9 +647,7 @@ function ps_showDetail( $checkPassword = true ) {
 
 
 function ps_deletePhoto() {
-    if( $checkPassword ) {
-        ps_checkPassword( "delete_photo" );
-        }
+    ps_checkPassword( "delete_photo" );
     
     global $tableNamePrefix;
     
